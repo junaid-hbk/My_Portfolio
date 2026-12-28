@@ -23,7 +23,7 @@ const Home = () => {
         </p>
 
         <div className="cta">
-          <a href="/Resume/mansuri.pdf" download className="btn">
+          <a href="/Resume/JUNAID MANSURI.pdf" download className="btn">
             Download Resume
           </a>
 
